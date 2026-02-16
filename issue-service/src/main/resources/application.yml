@@ -1,0 +1,34 @@
+
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    registry-fetch-interval-seconds: 30
+  instance:
+    status-page-url-path: /swagger-ui.html
+
+management:
+    info:
+        env:
+          enabled: true
+ 
+ 
+info:
+  app:
+    name: Issue Service
+    description: Microservice for managing issues
+    version: 1.0.0
+  company:
+    name: Deloitte
+    email: support@deloitte.com
+  build:
+    artifact: issue-service
+    group: com.deloitte
+  environment: development
+  features:
+    - REST API for issue management
+    - Integration with other services
+    - Spring Cloud LoadBalancer
